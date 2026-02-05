@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            padding: 60px;
+            font-size: 30px;
+            text-align: center;
+            color: aquamarine;
+        }
+        /* Desktop devices */
+        .container{
+            background-color: burlywood;
+        }
+        /* Mobile view  */
+
+      @media (max-width:600px){
+
+        .container{
+            background-color: rgb(163, 120, 206);
+            font-size: 20px;
+
+        
+        }
+    }
+        /* table view */
+        @media(min-width:601px) and (max-width:1024px){
+            .container{
+                background-color: brown;
+                color: cornflowerblue;
+                font-size: 15px;
+            }
+        }
+      
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        resize the screen <br>
+        check for the color change!
+    </div>
+
+    
+</body>
+</html>

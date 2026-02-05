@@ -1,0 +1,64 @@
+body{
+    background-color: lightgrey;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.face{
+    width: 50%;
+}
+.logo{
+    color: blue;
+    font-size: 50px;
+    font-weight: bold;
+}
+.fbline{
+    font-size: 25px;
+    color: black;
+    margin-top: 10px;
+}
+.loginbox{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+.loginbox input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid lightgrey;
+
+}
+.loginbtn{
+    background-color: blue;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+.loginbt:hover{
+    background-color: slateblue;
+
+}
+.forget{
+    display: block;
+    color: blue;
+    text-align: center;
+    margin: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+

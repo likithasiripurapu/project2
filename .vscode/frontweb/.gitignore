@@ -1,0 +1,53 @@
+
+# commands:
+
+git --version
+git init
+git add .(add the files)
+git commit -m "project 2"(to add paticular file)
+git config --global user.email "likithasiripurapu05@gmail.com"(add email)
+git config --global user.name "Likitha Siripurapu"(add name)
+git report add orgin https://github.com/likithasiripurapu/project2(ad project link)
+git branch -M main
+git push -u orgin main
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
